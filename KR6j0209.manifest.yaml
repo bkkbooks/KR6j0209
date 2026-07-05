@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0209_000.yaml, hash: 'sha256:8ec90235dea3e70314f4140182c9a74fb8f461562f574c17c54ec254dbc413f4'}
-  - {seq: 1, filename: KR6j0209_001.yaml, hash: 'sha256:a8d931405b0659a1ebd0eec0f84c4c4e330bd5dbd43899ad5fdbf06ee86f010b'}
+  - {seq: 1, filename: KR6j0209_001.yaml, hash: 'sha256:d898bd4fd82c518cf96fc53d62d2f714f3f05d6a783c749ee87f7377b9b4f661'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0209_001.markers.yaml, hash: 'sha256:8a2ee5ac67d1d7fedc83fb7cf2240b7c4b76a95fe3ca9bae0f69c1f62fc74a50'}
+  - {seq: 0, role: markers, filename: assets/KR6j0209_000.markers.yaml, hash: 'sha256:aafdce88bd1198ebf6c33a93ea247f3b1c37a87dfc91d54e9bd42a140d85a5df'}
+  - {seq: 1, role: markers, filename: assets/KR6j0209_001.markers.yaml, hash: 'sha256:4d2e43faca32768a951d740bedd8721c31f98f858b08aece04dfd1099697db50'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 舍利弗陀羅尼經
   type: juan
   level: 1
-hash: sha256:4d0a1d4673c96a9a0c57765e694a71fecd3e7adca582b944fdb48179eb350918
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:b762e7a021e39574a872cd615fa5ab8114d034c1b3278524697bf601f746406b
