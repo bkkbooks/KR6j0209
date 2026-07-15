@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0209/v1
 canonical_location: https://kanripo.org/bkk/KR6j0209/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 舍利弗陀羅尼經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0209_000.yaml, hash: 'sha256:8ec90235dea3e70314f4140182c9a74fb8f461562f574c17c54ec254dbc413f4'}
-  - {seq: 1, filename: KR6j0209_001.yaml, hash: 'sha256:d898bd4fd82c518cf96fc53d62d2f714f3f05d6a783c749ee87f7377b9b4f661'}
+  - {seq: 1, filename: KR6j0209_001.yaml, hash: 'sha256:2495057604e74c3f6686416a7f77438594d38ad320b2dd7dc2190b0e895eab73'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0209_000.markers.yaml, hash: 'sha256:aafdce88bd1198ebf6c33a93ea247f3b1c37a87dfc91d54e9bd42a140d85a5df'}
-  - {seq: 1, role: markers, filename: assets/KR6j0209_001.markers.yaml, hash: 'sha256:4d2e43faca32768a951d740bedd8721c31f98f858b08aece04dfd1099697db50'}
+  - {seq: 1, role: markers, filename: assets/KR6j0209_001.markers.yaml, hash: 'sha256:06ebb4dbe0c8d013623b3b7c0021e82e001cd1e20ce114645bdcef67f20a6540'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,4 +46,7 @@ table_of_contents:
   label: 舍利弗陀羅尼經
   type: juan
   level: 1
-hash: sha256:b762e7a021e39574a872cd615fa5ab8114d034c1b3278524697bf601f746406b
+hash: sha256:2e24a164e912916152ea050543539f48a9655af0f5f59ec215abda5a7e8169ef
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
